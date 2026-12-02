@@ -1,0 +1,37 @@
+# Xenon Tetrafluoride XeF4
+
+# Define datasets
+ndtset 21
+xcart:  -0.1   0.0   0.0 #Xe fixed position
+        -3.6906   0.0   0.0 #F1
+         3.6906   0.0   0.0 #F2
+         0.0  -3.6906   0.0 #F3
+         0.0   3.6906   0.0 #F4
+xcart+   0.01   0.0   0.0
+         0.0 0.0   0.0
+         0.0 0.0   0.0
+         0.0  0.0 0.0
+         0.0  0.0  0.0
+getwfk  -1
+nband    36
+
+
+acell 25 25 25
+ntypat 2
+znucl 54 9
+
+pp_dirpath "/home/tv/Downloads/ONCVPSP-PBE-PDv0.4-master"
+pseudos "Xe/Xe.psp8, F/F.psp8"
+
+natom 5
+typat 1 2 2 2 2
+
+
+ecut 30.0
+kptopt 0
+nkpt 1
+
+# Parameters for the SCF Procedure
+nstep 25
+toldfe 1.0d-9
+diemac 2.0      # no idea what this should be for XeF4
