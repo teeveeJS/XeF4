@@ -16,7 +16,7 @@ getwfk  -1
 nband    36
 
 
-acell 35 35 35
+acell 25 25 25
 ntypat 2
 znucl 54 9
 
@@ -27,7 +27,7 @@ natom 5
 typat 1 2 2 2 2
 
 
-ecut 20.0
+ecut 30.0
 kptopt 0
 nkpt 1
 
